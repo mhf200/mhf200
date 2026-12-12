@@ -1,4 +1,4 @@
-# Hi, I'm Jawad Fadlallah
+# Hi, I'm Mohammad Jawad Fadlallah
 
 **Software Developer | Backend Engineering & Full-Stack Applications**
 
